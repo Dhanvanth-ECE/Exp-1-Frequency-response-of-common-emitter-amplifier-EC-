@@ -1,0 +1,1 @@
+# Exp-1-Frequency-response-of-common-emitter-amplifier-EC-
